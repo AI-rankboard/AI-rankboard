@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Gpt.png" width="350" alt="AI-Ranklist" />
+  <img src="ai-rankboard.png" width="350" alt="AI-Rankboard" />
 </p>
 
 <h1 align="center">AI-Rankboard</h1>
