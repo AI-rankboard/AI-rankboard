@@ -2,7 +2,7 @@
   <img src="Gpt.png" width="350" alt="AI-Ranklist" />
 </p>
 
-<h1 align="center">AI-Ranklist</h1>
+<h1 align="center">AI-Rankboard</h1>
 <p align="center"><strong>Global AI API Relay Rankings · Updated: 2026.12.28</strong></p>
 
 <p align="center">
