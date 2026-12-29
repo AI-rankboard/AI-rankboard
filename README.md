@@ -47,7 +47,7 @@ This project brings together information on GPT API relay services for users wor
 | Rank | Site Name | Advertised Multiplier | IQ Test Pass Rate | Official Relay Rating | Cache Hit Rate | Account Pool Type | Official Website |
 |:---:|:---|---:|---:|---:|---:|:---|:---:|
 | **001** | **API-Station** | `0.09×` | 99% | Genuine | 97% | Pro 200-500 Account Pool | [https://api-station.com/](https://api-station.com/) |
-| **002** | **API Station** | `0.03×` | 99% | Genuine | 96% | Pro 500 Account Pool | [https://share-codex.top/](https://share-codex.top/) |
+| **002** | **UnoRouter** | `0.14×` | 99% | Genuine | 96% | Plus/Pro 100-500 Account Pool | [https://unorouter.com/](https://unorouter.com/) |
 | **003** | **StarLink API** | `0.12×` | 99% | Genuine | 94% | Pro 100-500 Account Pool | [https://sub.chancexj.com](https://sub.chancexj.com) |
 | **004** | **PuLuAI** | `0.15×` | 99% | Genuine | 93% | Plus/Pro 100-500 Account Pool | [https://www.puluai.com](https://www.puluai.com) |
 | **005** | **Cloudzone API** | `0.18×` | 98% | Genuine | 92% | Plus/Pro 200-500 Account Pool | [https://cloudzone-api.cyou](https://cloudzone-api.cyou) |
